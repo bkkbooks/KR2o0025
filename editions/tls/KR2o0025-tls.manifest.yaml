@@ -67,7 +67,7 @@ assets:
   - {seq: 20, role: markers, filename: assets/KR2o0025_020-tls.markers.yaml, hash: 'sha256:7804bb73a2b5fe4f99465134d0677b2261ddc8110ecf9c05767589d815230901'}
   - {seq: 21, role: markers, filename: assets/KR2o0025_021-tls.markers.yaml, hash: 'sha256:29be7c3a4168cc1fbd80dd8e77459ac28b7d47f1726228dfe3b459c7aa464ec9'}
   - {seq: 22, role: markers, filename: assets/KR2o0025_022-tls.markers.yaml, hash: 'sha256:254333544595932fd15b612b15c9a095eb6f549c8627b2aaa73f40652e2129a0'}
-  - {seq: 23, role: markers, filename: assets/KR2o0025_023-tls.markers.yaml, hash: 'sha256:fa36f2e0fc4d61da570f71625aec41422ddd84d2fec7c7f3c6f3aadf5cefac9d'}
+  - {seq: 23, role: markers, filename: assets/KR2o0025_023-tls.markers.yaml, hash: 'sha256:9037593c0e3020bb87d431e65cf0bf74716e9c96eb6b02c0a4821b84000bcb21'}
 table_of_contents:
 - ref:
     seq: 1
@@ -299,4 +299,4 @@ table_of_contents:
   label: 言公下
   type: section
   level: 1
-hash: sha256:790ac0d2ef3bd6f7ddb9b4c07a1955591a6a7f48beb73b5e4e5c34c641179704
+hash: sha256:24a9cfea009bbcc6170c3df063f32ee3b672360fb2c8445828feffac87f48895
